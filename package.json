@@ -1,0 +1,22 @@
+{
+  "name": "api-balance-whale",
+  "version": "0.6.0",
+  "description": "GPT 娘 · Codex 额度助手，显示 5 小时和每周剩余额度，支持互动气泡与自动跟随。",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node scripts/control.mjs open",
+    "desktop": "node scripts/control.mjs desktop",
+    "test": "node --test tests/*.test.mjs",
+    "install:mac": "node scripts/install-macos.mjs",
+    "uninstall:mac": "node scripts/uninstall-macos.mjs",
+    "probe:mac": "node scripts/probe-macos.mjs"
+  },
+  "codexBuild": "gpt-niang-r6-20261215",
+  "distributionName": "GPT-Niang-v0.6.0",
+  "releaseTag": "gpt-niang-v0.6.0"
+}
